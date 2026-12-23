@@ -1,0 +1,33 @@
+
+package com.capgemini.training.programmingelement.practiceprograms;
+
+import java.util.Scanner;
+
+/**
+ * Calculates simple interest.
+ *
+ * @author Aakriti
+ * @since 21-12-2026
+ */
+public class SimpleInterest {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter principal amount: ");
+        double principal = sc.nextDouble();
+
+        System.out.print("Enter rate of interest: ");
+        double rate = sc.nextDouble();
+
+        System.out.print("Enter time in years: ");
+        double time = sc.nextDouble();
+
+        double simpleInterest = (principal * rate * time) / 100;
+
+        System.out.println("Simple Interest: " + simpleInterest);
+
+        sc.close();
+    }
+}

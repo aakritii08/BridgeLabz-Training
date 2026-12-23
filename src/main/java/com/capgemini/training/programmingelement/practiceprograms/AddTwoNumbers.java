@@ -1,5 +1,5 @@
 
-package com.capgemini.training.programmingelement;
+package com.capgemini.training.programmingelement.practiceprograms;
 
 import java.util.Scanner;
 
@@ -7,7 +7,7 @@ import java.util.Scanner;
  * Accepts two numbers from the user and calculates their sum.
  *
  * @author Aakriti
- * @since 23-12-2026
+ * @since 20-12-2026
  */
 public class AddTwoNumbers {
 
